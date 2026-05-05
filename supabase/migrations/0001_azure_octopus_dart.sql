@@ -1,0 +1,1 @@
+ALTER TABLE invoices ADD COLUMN order_id UUID REFERENCES orders(id);
